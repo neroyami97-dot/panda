@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perdóname, Pandita 🐼💗</title>
+
+<style>
+* {
+ box-sizing:border-box;
+}
+
+body {
+ margin:0;
+ min-height:100vh;
+ padding:20px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:linear-gradient(135deg,#ffe0ec,#fff4f7,#fbd6e5);
+ font-family:'Segoe UI',sans-serif;
+ color:#80546a;
+ overflow-x:hidden;
+ text-align:center;
+}
+
+.card {
+ width:min(100%,460px);
+ background:#ffffffed;
+ padding:30px 20px;
+ border-radius:30px;
+ box-shadow:0 12px 40px #d889aa55;
+ position:relative;
+ z-index:2;
+ border:2px solid white;
+}
+
+.panda {
+ font-size:85px;
+ animation:bounce 2s infinite;
+}
+
+h1 {
+ color:#e477a0;
+ font-size:28px;
+}
+
+p {
+ line-height:1.8;
+ font-size:16px;
+}
+
+.buttons {
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:20px;
+ margin:35px 0;
+ min-height:110px;
+ position:relative;
+ isolation:isolate;
+}
+
+button {
+ border:0;
+ border-radius:40px;
+ padding:14px 22px;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
+ transition:transform .25s ease;
+ white-space:nowrap;
+}
+
+#yes {
+ background:#ef6c9e;
+ color:white;
+ box-shadow:0 5px 15px #ef6c9e55;
+ position:relative;
+ z-index:2;
+ transform-origin:center;
+}
+
+#no {
+ background:#ffe0eb;
+ color:#a85e7d;
+ position:relative;
+ z-index:5;
+ transform-origin:center;
+}
+
+#reaction {
+ min-height:135px;
+ font-size:22px;
+}
+
+#success {
+ display:none;
+}
+
+.friends {
+ font-size:95px;
+ margin:20px 0;
+ animation:bounce 2s infinite;
+}
+
+.heart {
+ position:fixed;
+ bottom:-30px;
+ z-index:1;
+ animation:float 8s linear forwards;
+ pointer-events:none;
+}
+
+.small {
+ font-size:12px;
+ color:#c18aa2;
+}
+
+.cat-animation {
+ font-size:65px;
+ margin:12px 0;
+ display:inline-block;
+}
+
+.cat-message {
+ font-size:17px;
+ font-weight:bold;
+ animation:appear .4s ease;
+}
+
+.attempt {
+ font-size:13px;
+ margin-top:10px;
+ color:#d58aa7;
+}
+
+@keyframes appear {
+ from {
+  opacity:0;
+  transform:translateY(15px) scale(.7);
+ }
+ to {
+  opacity:1;
+  transform:translateY(0) scale(1);
+ }
+}
+
+@keyframes bounce {
+ 50% {transform:translateY(-10px)}
+}
+
+@keyframes float {
+ to {
+  transform:translateY(-110vh) rotate(360deg);
+  opacity:0;
+ }
+}
+
+.sad {
+ animation:sad .8s infinite;
+}
+
+@keyframes sad {
+ 0%,100% {transform:rotate(-10deg) translateY(0)}
+ 50% {transform:rotate(10deg) translateY(8px)}
+}
+
+.plead {
+ animation:plead 1s infinite;
+}
+
+@keyframes plead {
+ 0%,100% {transform:scale(1)}
+ 50% {transform:scale(1.2) translateY(-8px)}
+}
+
+.cry {
+ animation:cry .5s infinite;
+}
+
+@keyframes cry {
+ 0%,100% {transform:translateX(-5px)}
+ 50% {transform:translateX(5px)}
+}
+
+.pray {
+ animation:pray 1s infinite;
+}
+
+@keyframes pray {
+ 0%,100% {transform:translateY(0)}
+ 50% {transform:translateY(-12px) rotate(-8deg)}
+}
+
+.heart {
+ animation:heart 1s infinite;
+}
+
+@keyframes heart {
+ 0%,100% {transform:scale(1)}
+ 50% {transform:scale(1.3)}
+}
+
+.shake {
+ animation:shake .3s infinite;
+}
+
+@keyframes shake {
+ 0%,100% {transform:translateX(-4px)}
+ 50% {transform:translateX(4px)}
+}
+
+.hug {
+ animation:hug 1s infinite;
+}
+
+@keyframes hug {
+ 0%,100% {transform:scale(1)}
+ 50% {transform:scale(1.25)}
+}
+
+.eyes {
+ animation:eyes 1.5s infinite;
+}
+
+@keyframes eyes {
+ 0%,100% {transform:scale(1)}
+ 50% {transform:scale(1.2) translateY(-5px)}
+}
+
+.bounce {
+ animation:bounce .6s infinite;
+}
+
+@media(max-width:380px) {
+ .card {
+  padding:25px 14px;
+ }
+
+ h1 {
+  font-size:24px;
+ }
+
+ button {
+  padding:12px 17px;
+  font-size:14px;
+ }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+ <source src="emobabsadode-andrey-serrano.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+
+<div id="question">
+
+ <div class="panda">🐼💗</div>
+
+ <h1>Una disculpita, Pandita 🥺</h1>
+
+ <p>
+ Holaaa, Pandita. 🐼<br><br>
+
+ Sé que te hice enojar y quería pedirte una disculpa
+ de corazón. No fue mi intención hacerte sentir mal
+ ni arruinar tu día.<br><br>
+
+ Sé que a veces puedo ser un poquito insoportable
+ JAJAJA, pero quiero que sepas que valoro mucho
+ nuestra amistad.<br><br>
+
+ No quiero que una tontería arruine los buenos
+ momentos que compartimos. Prometo intentar
+ portarme mejor (no prometo dejar de molestarte
+ completamente porque sería mucho pedir JAJAJA)
+ en tal caso levantarme. 😭<br><br>
+
+ Así que, mi querida Pandita...<br>
+ <b>¿Me perdonas? 🥺💗</b>
+ </p>
+
+ <div class="buttons">
+  <button id="yes" onclick="forgive()">
+   ¡SÍ, TE PERDONO! 💗
+  </button>
+
+  <button id="no" onclick="sayNo()">
+   NO 😾
+  </button>
+ </div>
+
+ <div id="reaction"></div>
+
+ <div class="small">
+ Una disculpa hecha con cariño para ti 🐼
+ </div>
+
+</div>
+
+<div id="success">
+
+ <div class="friends">🐼🤝🐼</div>
+
+ <h1>¡GRACIAS, PANDITA! 🥹💗</h1>
+
+ <div style="font-size:65px">🧸🌷🐱</div>
+
+ <p>
+ ¡Sabía que Pandita tenía un corazón enorme!
+ JAJAJA.<br><br>
+
+ Gracias por perdonarme. Eres una amiga increíble
+ y no quisiera que una tontería arruine nuestra
+ bonita amistad.<br><br>
+
+ Prometo no hacerte enojar (bueno, al menos
+ lo intentaré JAJAJA). 😭<br><br>
+
+ Gracias por ser esa personita tan genial.
+ ¡Nunca cambies!<br><br>
+
+ <b>¡Te quiero mucho, pandita dormilon! 🐼💗</b>
+ </p>
+
+ <div style="font-size:35px">
+ 💗🐼💗🐱💗
+ </div>
+
+</div>
+
+</div>
+
+<script>
+let attempts = 0;
+let yesScale = 1;
+let noScale = 1;
+
+const yes = document.getElementById('yes');
+const no = document.getElementById('no');
+const music = document.getElementById('music');
+const reaction = document.getElementById('reaction');
+
+const animations = [
+ {
+  emoji:"😿",
+  text:"¡Noooo, Pandita! ¡Me rompiste el corazoncito!",
+  effect:"sad"
+ },
+ {
+  emoji:"🥺🐱",
+  text:"Mira estos ojitos... ¿No me perdonas?",
+  effect:"plead"
+ },
+ {
+  emoji:"😭😭",
+  text:"¡BUAAAA! ¡Pandita sigue enojada!",
+  effect:"cry"
+ },
+ {
+  emoji:"🐱🙏",
+  text:"Por favorcito... prometo portarme bien.",
+  effect:"pray"
+ },
+ {
+  emoji:"🐈💗",
+  text:"¡Te regalo estos corazones como soborno!",
+  effect:"heart"
+ },
+ {
+  emoji:"😿💧",
+  text:"Hasta mis lágrimas tienen lágrimas...",
+  effect:"shake"
+ },
+ {
+  emoji:"🐱🧸",
+  text:"¡Un abracito para que se te pase el enojo!",
+  effect:"hug"
+ },
+ {
+  emoji:"🥹",
+  text:"¿Y si te hago ojitos de gatito?",
+  effect:"eyes"
+ },
+ {
+  emoji:"🐈‍⬛",
+  text:"¡No me rendiré hasta tener el perdón, oh ser de paz, Pandita!",
+  effect:"bounce"
+ },
+ {
+  emoji:"😭🐾",
+  text:"¡Estos gatitos necesitan tu ayuda!",
+  effect:"cry"
+ },
+ {
+  emoji:"🐱💌",
+  text:"Te escribí mil disculpas, ¿ahora sí?",
+  effect:"heart"
+ },
+ {
+  emoji:"🥺👉👈",
+  text:"Una última oportunidad... porfiiii.",
+  effect:"plead"
+ }
+];
+
+function startMusic() {
+ if(music.paused) {
+  music.play().catch(()=>{});
+ }
+}
+
+function sayNo() {
+ attempts++;
+
+ startMusic();
+
+ // Crecimiento limitado del botón SÍ
+ yesScale = Math.min(1.8, 1 + attempts * 0.055);
+
+ // Reducción progresiva del botón NO
+ noScale = Math.max(0.35, Math.pow(0.94, attempts));
+
+ yes.style.transform = `scale(${yesScale})`;
+ no.style.transform = `scale(${noScale})`;
+
+ // Cambiar animación en cada intento
+ const current = animations[(attempts - 1) % animations.length];
+
+ reaction.innerHTML = `
+  <div class="cat-animation ${current.effect}">
+   ${current.emoji}
+  </div>
+
+  <div class="cat-message">
+   ${current.text}
+  </div>
+
+  <div class="attempt">
+   Intento número ${attempts} 🐾
+  </div>
+ `;
+
+ createHearts(4);
+}
+
+function forgive() {
+ startMusic();
+
+ document.getElementById('question').style.display = 'none';
+ document.getElementById('success').style.display = 'block';
+
+ createHearts(60);
+}
+
+function createHearts(n) {
+ for(let i = 0; i < n; i++) {
+  const h = document.createElement('div');
+
+  h.className = 'heart';
+
+  h.textContent = [
+   '💗','💕','🌸','💖','🐾'
+  ][Math.floor(Math.random() * 5)];
+
+  h.style.left = Math.random() * 100 + '%';
+  h.style.fontSize = (15 + Math.random() * 25) + 'px';
+  h.style.animationDuration = (5 + Math.random() * 5) + 's';
+
+  document.body.appendChild(h);
+
+  setTimeout(() => h.remove(), 11000);
+ }
+}
+
+// Decoración inicial
+createHearts(20);
+setInterval(() => createHearts(2), 2000);
+
+</script>
+
+</body>
+</html>
